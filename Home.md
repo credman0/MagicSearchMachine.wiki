@@ -25,7 +25,10 @@ Type search - searches for types OR subtypes
 Printings search - search for cards with particular printing
 
 ### id:
-Identity search - searches for specific color identity. This can include multiple colors on one line (e.g. urg = blue red green). c will find colorless cards.
+Identity search - searches for specific color identity. This can include multiple colors on one line (e.g. id:urg = blue red green). c will find colorless cards.
+
+### m:
+Mana symbol search - will find cards that have the given mana symbols (e.g. c:ur). This almost finds cards with the given "color" in a magic rules sense, except cards like the pact cycle will be missed because they don't have the expected cost.
 
 ### cmc=|>=|>|<=|<
 Converted mana cost search - searches for cmcs with the given relation (e.g. cmc<=3)
